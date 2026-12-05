@@ -1,0 +1,16 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Logs
+*.log
+
+# Ignore real config containing secrets
+src/main/resources/config.properties
+
+# OS files
+.DS_Store
+Thumbs.db

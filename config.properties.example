@@ -1,0 +1,13 @@
+# ---- MySQL Database ----
+db.url=jdbc:mysql://localhost:3306/ai_sql_assistant?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.username=root
+db.password=your_mysql_password
+
+# ---- Google Gemini API ----
+gemini.api.key=your_gemini_api_key
+gemini.model=gemini-2.5-flash
+gemini.api.url=https://generativelanguage.googleapis.com/v1beta/models
+
+# ---- Application ----
+app.theme=dark
+app.name=AI SQL Assistant Pro
